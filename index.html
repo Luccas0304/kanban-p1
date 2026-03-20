@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Kanban Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Kanban Prova P1</h1>
+        <button id="add-card">+ Novo Card</button>
+    </header>
+
+    <main class="kanban">
+        <section class="column" id="todo">
+            <h2>A Fazer</h2>
+            <div class="cards-container"></div>
+        </section>
+
+        <section class="column" id="doing">
+            <h2>Fazendo</h2>
+            <div class="cards-container"></div>
+        </section>
+
+        <section class="column" id="done">
+            <h2>Concluído</h2>
+            <div class="cards-container"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
