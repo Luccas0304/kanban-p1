@@ -1,9 +1,9 @@
-// 1. SELEÇÃO DE ELEMENTOS GLOBAIS (Ficam no topo, fora de loops)
+// 1. SELEÇÃO DE ELEMENTOS GLOBAIS 
 const columns = document.querySelectorAll(".column");
 const btnNovoCard = document.getElementById('add-card');
 const colunaAFAzer = document.querySelector('#todo .cards-container');
 
-// 2. FUNÇÃO DE CRIAR CARD (Define uma vez só)
+// 2. FUNÇÃO DE CRIAR CARD 
 function criarCard(texto) {
     const card = document.createElement('div');
     card.classList.add('card');
@@ -18,7 +18,7 @@ function criarCard(texto) {
     colunaAFAzer.appendChild(card);
 }
 
-// 3. EVENTO DO BOTÃO (Configura apenas uma vez)
+// 3. EVENTO DO BOTÃO 
 btnNovoCard.addEventListener('click', () => {
     const textoTarefa = prompt("O que precisa ser feito?");
     if (textoTarefa) {
@@ -39,7 +39,7 @@ document.addEventListener("dragend", (e) => {
     }
 });
 
-// 5. CONFIGURAÇÃO DAS COLUNAS (Onde o loop é necessário)
+// 5. CONFIGURAÇÃO DAS COLUNAS (Loop)
 columns.forEach((column) => {
     const container = column.querySelector(".cards-container");
 
@@ -56,7 +56,6 @@ columns.forEach((column) => {
         column.classList.remove("drag-over");
         const cardSendoArrastado = document.querySelector(".dragging");
         
-        // Importante: Adicionamos ao container de cards daquela coluna específica
         container.appendChild(cardSendoArrastado);
     });
 });
